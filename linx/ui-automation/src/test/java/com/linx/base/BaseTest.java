@@ -1,0 +1,38 @@
+package com.linx.base;
+import com.microsoft.playwright.Browser;
+import com.microsoft.playwright.BrowserContext;
+import com.microsoft.playwright.Playwright;
+import org.testng.annotations.*;
+import com.microsoft.playwright.Page;
+
+public class BaseTest 
+{
+    protected Playwright playwright;
+    protected Browser browser;
+    protected BrowserContext context;
+    protected Page page;
+
+    @BeforeMethod
+    public void setUp()
+    {
+        playwright = Playwright.create();
+        browser = playwright.chromium().launch();
+        context = browser.newContext();
+        page = context.newPage();
+    }
+
+    @AfterMethod(alwaysRun = true)
+    public void tearDown() 
+    {
+        if (context != null) {
+            context.close();
+        }
+        if (browser != null) {
+            browser.close();
+        }
+        if (playwright != null) {
+            playwright.close();
+        }
+    }
+    
+}

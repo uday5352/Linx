@@ -1,0 +1,80 @@
+[
+    {
+        "testCaseId": "TC_001",
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@example.com",
+        "gender": "Male",
+        "mobile": "9876543210",
+        "subject": "Maths",
+        "hobby": "Sports",
+        "picture": "src/test/resources/images/sample.jpg",
+        "expectedResult": "SUCCESS",
+        "invalidField": ""
+    },
+    {
+        "testCaseId": "TC_002",
+        "firstName": "David",
+        "lastName": "Brown",
+        "email": "david@example.com",
+        "gender": "Male",
+        "mobile": "9123456780",
+        "subject": "English",
+        "hobby": "Sports",
+        "picture": "src/test/resources/images/sample.jpg",
+        "expectedResult": "SUCCESS",
+        "invalidField": ""
+    },
+    {
+        "testCaseId": "TC_003",
+        "firstName": "",
+        "lastName": "Smith",
+        "email": "john@example.com",
+        "gender": "Male",
+        "mobile": "9876543210",
+        "subject": "Maths",
+        "hobby": "Sports",
+        "picture": "src/test/resources/images/sample.jpg",
+        "expectedResult": "FAILURE",
+        "invalidField": "firstName"
+    },
+    {
+        "testCaseId": "TC_004",
+        "firstName": "John",
+        "lastName": "",
+        "email": "john@example.com",
+        "gender": "Male",
+        "mobile": "9876543210",
+        "subject": "Maths",
+        "hobby": "Sports",
+        "picture": "src/test/resources/images/sample.jpg",
+        "expectedResult": "FAILURE",
+        "invalidField": "lastName"
+    },
+    {
+        "testCaseId": "TC_005",
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "invalid-email",
+        "gender": "Male",
+        "mobile": "9876543210",
+        "subject": "Maths",
+        "hobby": "Sports",
+        "picture": "src/test/resources/images/sample.jpg",
+        "expectedResult": "FAILURE",
+        "invalidField": "email"
+    },
+    {
+        "testCaseId": "TC_006",
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@example.com",
+        "gender": "Male",
+        "mobile": "12345",
+        "subject": "Maths",
+        "hobby": "Sports",
+        "picture": "src/test/resources/images/sample.jpg",
+        "expectedResult": "FAILURE",
+        "invalidField": "mobile"
+    }
+]
